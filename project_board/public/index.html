@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Board</title>
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="app.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <button class="brand" id="homeBtn" title="Alle Boards">
+      <img src="icon.svg" alt=""> <span>Project Board</span>
+    </button>
+    <input id="boardTitle" class="board-title hidden" maxlength="120" aria-label="Board-Titel">
+    <div class="spacer"></div>
+    <div id="people" class="people"></div>
+    <span id="conn" class="conn hidden" title="Verbindung"></span>
+    <button id="shareBtn" class="btn hidden">Gastlink</button>
+  </header>
+  <main id="main"></main>
+  <div id="toast" class="toast hidden" role="status"></div>
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card" id="modalCard"></div>
+  </div>
+  <input type="file" id="filePicker" class="hidden">
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "project-board",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gemeinsame Projekt-Boards für Home Assistant",
+  "main": "server.js",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "8.18.3"
+  }
+}
