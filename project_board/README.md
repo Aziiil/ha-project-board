@@ -22,7 +22,7 @@ Tipp: Für Kolleginnen und Kollegen kannst du in Home Assistant eigene Benutzer 
 ### Für Gäste ohne Home-Assistant-Konto (optional)
 1. In Cloudflare Zero Trust → *Networks → Tunnels →* dein Tunnel → *Public Hostname* hinzufügen:
    - Subdomain z. B. `board`, Domain deine Domain
-   - Service: `HTTP` → `local-project-board:8100`
+   - Service: `HTTP` → `0f1ea6d7-project-board:8100` (Hostname steht in der App-Info)
 2. In dieser App unter *Konfiguration* `public_url` setzen, z. B. `https://board.example.de`.
 3. App neu starten. Im Board oben auf **Gastlink** klicken und den Link teilen.
 
